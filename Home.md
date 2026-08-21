@@ -14,12 +14,7 @@
 
 - My works often center around European political ideologies, settings, and characters being based in the series of Attack On Titan; I often delve in the “gray” and complex moralities. That said, even if my characters and my stories have such themes, I do not support Eurocentrism or the Far-Right, and all my works are anti-colonial and meant to be progressive in their political messaging. If I may fall in these sensetive matters or  
 
-> [!info] # Semper Creans
-> # External links
-> > Archive Of Our Own
-> > Wattpad
-> >
-
+# About Me
 
 Hello, Welcome to my website! This is a place where I store all my characters, art, and lore.  I aim to make this site my finished guide, and by the end, I will have all my character profiles detailing how I developed them, their character analysis, and backstories will be done, along with almost all of my various series events and introductions. I even plan for this to be a good archive for even those characters I do not focus on that much, as an “oc mom” I can never stop loving my babies.
 
